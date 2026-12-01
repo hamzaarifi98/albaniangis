@@ -1,0 +1,31 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+}
+
+.basemap-toggle {
+  width: auto !important;          /* MapLibre's control buttons are square icons by default */
+  padding: 0 10px;
+  font: 600 12px/29px sans-serif;
+}
+
+.map-error {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 90%;
+  padding: 10px 14px;
+  border-radius: 4px;
+  background: #b3261e;
+  color: #fff;
+  font: 14px/1.4 sans-serif;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.3);
+  z-index: 10;
+}
